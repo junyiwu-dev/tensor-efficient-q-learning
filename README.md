@@ -1,9 +1,5 @@
 # Tensor-Efficient Q-Learning (TEQL)
 
-## Supplementary Code for Technometrics Submission
-
-**Paper Title:** Tensor-Efficient High-Dimensional Q-Learning
-
 This repository contains the complete implementation and reproducible code for all experimental results presented in the paper.
 
 ---
