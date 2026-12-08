@@ -258,6 +258,20 @@ This implementation builds upon the tensor low-rank RL framework from:
 
 ---
 
+## Citation
+
+If you use TEQL in your research, please cite our [paper](https://doi.org/10.1080/00401706.2026.2702440).
+
+```bibtex
+@article{wu2026teql,
+  author  = {Wu, Junyi and Li, Dan},
+  title   = {Tensor-Efficient High-Dimensional {Q}-learning},
+  journal = {Technometrics},
+  year    = {2026},
+  doi     = {10.1080/00401706.2026.2702440}
+}
+```
+
 ## License
 
 MIT License
